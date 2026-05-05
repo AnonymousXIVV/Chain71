@@ -1,0 +1,32 @@
+Applied migrations: (none)
+Current schema version: 19
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+  - 0019_staff_plain_password.sql
+[Tue May  5 14:21:54 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Tue May  5 14:22:04 2026] 127.0.0.1:43006 Accepted
+[Tue May  5 14:22:05 2026] 127.0.0.1:43006 [200]: GET /api/market/fx-rates
+[Tue May  5 14:22:05 2026] 127.0.0.1:43006 Closing
+[Tue May  5 14:22:05 2026] 127.0.0.1:43008 Accepted
+[Tue May  5 14:22:05 2026] 127.0.0.1:43008 [200]: GET /api/platform/settings
+[Tue May  5 14:22:05 2026] 127.0.0.1:43008 Closing
+[Tue May  5 14:22:05 2026] 127.0.0.1:43014 Accepted
+[Tue May  5 14:22:05 2026] 127.0.0.1:43014 [200]: GET /api/market/fx-rates
+[Tue May  5 14:22:05 2026] 127.0.0.1:43014 Closing
